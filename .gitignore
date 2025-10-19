@@ -1,0 +1,66 @@
+# -------------------------
+# Node.js & Express Project
+# -------------------------
+
+# Dependency directories
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.test
+.env.production
+
+# Logs
+logs
+*.log
+logs/*
+debug.log
+error.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE/editor configs
+.vscode/
+.idea/
+*.iml
+
+# Build or coverage output
+dist/
+build/
+coverage/
+
+# OS generated files
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# Local database or cache files
+*.db
+*.sqlite
+.cache/
+.tmp/
+
+# Compiled addons (if using native modules)
+*.node
+
+# Test output
+jest-html-reporters-*
+.nyc_output
+
+# -------------------------
+# Custom project exclusions
+# -------------------------
+RequestLogger.txt
+ErrorLogger.txt
